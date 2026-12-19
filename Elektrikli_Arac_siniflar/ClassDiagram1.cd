@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Elektrikli_Arac_siniflar.ACSarjUnitesi">
+    <Position X="9" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAAAAAAAAAAAAIAABAAAAAAAAAAAA=</HashCode>
+      <FileName>ACSarjUnitesi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.Arac">
+    <Position X="6.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAgABAAAEAAAAAAAAAABAAAAAAAAAACAAAAA=</HashCode>
+      <FileName>Arac.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.DCSarjUnitesi">
+    <Position X="12.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAAAAAAAAAAAAIAABAAAAAAAAAAAA=</HashCode>
+      <FileName>DCSarjUnitesi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.ElektrikliArac">
+    <Position X="6.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>ElektrikliArac.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.Rapor">
+    <Position X="15.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAIAAAAAAAAAAAAAAAAAAAAAAAAAIA=</HashCode>
+      <FileName>Rapor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.SarjIslemi" BaseTypeListCollapsed="true">
+    <Position X="18.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAIMAAAEBAAAAAAAIAABAgAACAQAAQAABCAAAAI=</HashCode>
+      <FileName>SarjIslemi.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Elektrikli_Arac_siniflar.SarjUnitesi">
+    <Position X="10.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQACAAAgAAAAAEABAAAAAAAAAIAABABABAAAAAAAA=</HashCode>
+      <FileName>SarjUnitesi.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Interface Name="Elektrikli_Arac_siniflar.IBilgilendirilebilir">
+    <Position X="14.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IBilgilendirilebilir.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Elektrikli_Arac_siniflar.IUcretlendirilebilir">
+    <Position X="16.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>IUcretlendirilebilir.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
